@@ -1,6 +1,23 @@
 {
   "$schema": "https://opencode.ai/config.json",
   "model": "google/gemini-3-flash-preview",
+  "small_model": "ollama/qwen2.5-coder:7b",
+  "provider": {
+    "ollama": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Ollama (local)",
+      "options": {
+        "baseURL": "http://localhost:11434/v1",
+        "apiKey": "ollama"
+      },
+      "models": {
+        "qwen2.5-coder:7b": {
+          "name": "Qwen 2.5 Coder 7B",
+          "tools": true
+        }
+      }
+    }
+  },
   "agent": {
     "build": {
       "mode": "primary",
