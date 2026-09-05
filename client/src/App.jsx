@@ -1,11 +1,82 @@
+import DashboardLayout from './components/layout/DashboardLayout';
+import Header from './components/dashboard/Header';
+import ReadinessCard from './components/dashboard/ReadinessCard';
+import SubjectsGrid from './components/dashboard/SubjectsGrid';
+import LearningPath from './components/dashboard/LearningPath';
+import QuickHelp from './components/dashboard/QuickHelp';
+import StudyTip from './components/dashboard/StudyTip';
+
 function App() {
+  const user = {
+    name: "Alex",
+    percentage: 78,
+    change: 12
+  };
+
+  const subjects = [
+    { name: 'Mathematics', icon: 'Calculator', percentage: 85, color: '#6366f1', focusTopic: 'Calculus', topicCount: 12 },
+    { name: 'Physics', icon: 'Zap', percentage: 72, color: '#f59e0b', focusTopic: 'Thermodynamics', topicCount: 8 },
+    { name: 'Chemistry', icon: 'FlaskConical', percentage: 64, color: '#10b981', focusTopic: 'Organic Chem', topicCount: 15 },
+    { name: 'Biology', icon: 'Dna', percentage: 91, color: '#ec4899', focusTopic: 'Genetics', topicCount: 10 },
+    { name: 'English', icon: 'BookOpen', percentage: 76, color: '#e11d48', focusTopic: 'Reading & Grammar', topicCount: 8 },
+  ];
+
+  const learningSteps = [
+    { title: 'Foundations', description: 'Mastering the basics of algebra and geometry.', status: 'Completed' },
+    { title: 'Core Concepts', description: 'Deep dive into functions and trigonometry.', status: 'In Progress' },
+    { title: 'Advanced Prep', description: 'Intensive mock exams and review sessions.', status: 'Upcoming' },
+    { title: 'Final Review', description: 'Comprehensive review of all high-yield topics.', status: 'Upcoming' },
+  ];
+
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-950">
-      <h1 className="text-4xl font-bold text-blue-500">
-        Tailwind is working
-      </h1>
-    </div>
-  )
+    <DashboardLayout>
+      <Header name={user.name} />
+      
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div className="lg:col-span-2">
+          <ReadinessCard 
+            name={user.name} 
+            percentage={user.percentage} 
+            change={user.change} 
+          />
+        </div>
+        
+        <div className="space-y-6">
+          <div className="p-6 rounded-3xl border border-slate-100 bg-white shadow-sm flex flex-col justify-center items-center text-center">
+            <div className="w-16 h-16 bg-indigo-50 rounded-full flex items-center justify-center text-indigo-600 mb-4">
+              <span className="text-2xl font-bold">3</span>
+            </div>
+            <h3 className="font-bold text-slate-800 mb-1">Upcoming Tasks</h3>
+            <p className="text-sm text-slate-500">You have 3 practice sets scheduled for today.</p>
+            <button className="mt-4 px-6 py-2 bg-indigo-600 text-white rounded-xl font-semibold text-sm hover:bg-indigo-700 transition-colors">
+              View Schedule
+            </button>
+          </div>
+          <QuickHelp />
+        </div>
+      </div>
+
+      <SubjectsGrid subjects={subjects} />
+      
+      <LearningPath steps={learningSteps} activeGrade={11} />
+
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
+        {[1, 2, 3].map((i) => (
+          <div key={i} className="p-6 rounded-3xl border border-slate-100 bg-white hover:border-indigo-100 transition-colors shadow-sm">
+            <div className="w-10 h-10 bg-indigo-100 rounded-lg flex items-center justify-center mb-4 text-indigo-600 font-bold">
+              {i}
+            </div>
+            <h3 className="font-semibold text-slate-800">Resource {i}</h3>
+            <p className="text-sm text-slate-500 mt-2">
+              Access high-quality study materials and practice questions.
+            </p>
+          </div>
+        ))}
+      </div>
+
+      <StudyTip />
+    </DashboardLayout>
+  );
 }
 
-export default App
+export default App;

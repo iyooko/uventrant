@@ -1,6 +1,7 @@
 const express = require('express');
 const router = express.Router();
 const User = require('../models/User');
+const validateUser = require('../middleware/validateUser');
 
 // @route   GET /api/users
 // @desc    Get all users
@@ -26,6 +27,56 @@ router.post('/', async (req, res) => {
     res.status(201).json(newUser);
   } catch (err) {
     res.status(400).json({ message: err.message });
+  }
+});
+
+// @route   PUT /api/users/:id
+// @desc    Update a user
+router.put('/:id', validateUser, async (req, res) => {
+  try {
+    const user = await User.findByIdAndUpdate(
+      req.params.id,
+      { name: req.body.name, email: req.body.email },
+      { new: true, runValidators: true }
+    );
+    if (!user) {
+      return res.status(404).json({ message: 'User not found' });
+    }
+    res.json(user);
+  } catch (err) {
+    res.status(400).json({ message: err.message });
+  }
+});
+
+// @route   PATCH /api/users/:id
+// @desc    Update a user
+router.patch('/:id', validateUser, async (req, res) => {
+  try {
+    const user = await User.findByIdAndUpdate(
+      req.params.id,
+      { name: req.body.name, email: req.body.email },
+      { new: true, runValidators: true }
+    );
+    if (!user) {
+      return res.status(404).json({ message: 'User not found' });
+    }
+    res.json(user);
+  } catch (err) {
+    res.status(400).json({ message: err.message });
+  }
+});
+
+// @route   DELETE /api/users/:id
+// @desc    Delete a user
+router.delete('/:id', async (req, res) => {
+  try {
+    const user = await User.findByIdAndDelete(req.params.id);
+    if (!user) {
+      return res.status(404).json({ message: 'User not found' });
+    }
+    res.json({ message: 'User deleted successfully' });
+  } catch (err) {
+    res.status(500).json({ message: err.message });
   }
 });
 

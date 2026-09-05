@@ -16,6 +16,20 @@
           "tools": true
         }
       }
+    },
+    "groq": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Groq",
+      "options": {
+        "baseURL": "https://api.groq.com/openai/v1",
+        "apiKey": "{env:GROQ_API_KEY}"
+      },
+      "models": {
+        "llama-3.3-70b-versatile": {
+          "name": "Llama 3.3 70B (Groq)",
+          "tools": true
+        }
+      }
     }
   },
   "agent": {
@@ -41,6 +55,15 @@
       "mode": "subagent",
       "model": "ollama/qwen2.5-coder:7b",
       "permission": { "edit": "allow", "bash": { "*": "ask" } }
+    },
+    "groq-build": {
+      "description": "Fast free fallback via Groq",
+      "mode": "subagent",
+      "model": "groq/llama-3.3-70b-versatile",
+      "permission": {
+        "edit": "allow",
+        "bash": { "*": "allow", "git push": "ask" }
+      }
     }
   }
 }
