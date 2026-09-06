@@ -13,3 +13,9 @@ known issues get established.
   destructive, stop and ask before proceeding.
 - Update this file when architecture decisions are made, so future
   sessions don't have to rediscover them.
+
+## Credential handling
+- Never console.log, print, or otherwise output a full connection
+  string, API key, or password value — not even for debugging. If a
+  connection fails, log which env var is missing/undefined, not its
+  value. This applies to MONGODB_URI, POSTGRES_URI, and any API keys.
