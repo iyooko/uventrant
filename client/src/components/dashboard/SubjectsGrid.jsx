@@ -37,7 +37,9 @@ const SubjectsGrid = ({ subjects = [] }) => {
               <div className="flex justify-between items-center mt-1">
                 <span className="text-sm font-medium text-slate-700">{subject.focusTopic}</span>
                 <span className="text-xs bg-slate-100 text-slate-500 px-2 py-0.5 rounded-full">
-                  {subject.topicCount} topics
+                  {subject.conceptCount != null
+                    ? `${subject.conceptCount} concepts`
+                    : `${subject.topicCount} topics`}
                 </span>
               </div>
             </div>

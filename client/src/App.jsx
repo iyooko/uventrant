@@ -5,21 +5,44 @@ import SubjectsGrid from './components/dashboard/SubjectsGrid';
 import LearningPath from './components/dashboard/LearningPath';
 import QuickHelp from './components/dashboard/QuickHelp';
 import StudyTip from './components/dashboard/StudyTip';
+import { useState, useEffect } from 'react';
 
 function App() {
-  const user = {
-    name: "Alex",
-    percentage: 78,
-    change: 12
-  };
-
-  const subjects = [
+  const [subjects, setSubjects] = useState([
     { name: 'Mathematics', icon: 'Calculator', percentage: 85, color: '#6366f1', focusTopic: 'Calculus', topicCount: 12 },
     { name: 'Physics', icon: 'Zap', percentage: 72, color: '#f59e0b', focusTopic: 'Thermodynamics', topicCount: 8 },
     { name: 'Chemistry', icon: 'FlaskConical', percentage: 64, color: '#10b981', focusTopic: 'Organic Chem', topicCount: 15 },
     { name: 'Biology', icon: 'Dna', percentage: 91, color: '#ec4899', focusTopic: 'Genetics', topicCount: 10 },
     { name: 'English', icon: 'BookOpen', percentage: 76, color: '#e11d48', focusTopic: 'Reading & Grammar', topicCount: 8 },
-  ];
+  ]);
+
+  useEffect(() => {
+    let cancelled = false;
+    fetch('http://localhost:5000/api/subjects/progress')
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      })
+      .then((data) => {
+        if (cancelled || !Array.isArray(data)) return;
+        setSubjects((prev) =>
+          prev.map((s) => {
+            const match = data.find((d) => d.name === s.name);
+            return match ? { ...s, conceptCount: match.conceptCount } : s;
+          })
+        );
+      })
+      .catch(() => {
+        // Backend down: keep the fallback subjects array untouched.
+      });
+    return () => { cancelled = true; };
+  }, []);
+
+  const user = {
+    name: "Alex",
+    percentage: 78,
+    change: 12
+  };
 
   const learningSteps = [
     { title: 'Foundations', description: 'Mastering the basics of algebra and geometry.', status: 'Completed' },
