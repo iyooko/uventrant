@@ -19,3 +19,9 @@ known issues get established.
   string, API key, or password value — not even for debugging. If a
   connection fails, log which env var is missing/undefined, not its
   value. This applies to MONGODB_URI, POSTGRES_URI, and any API keys.
+
+## Infrastructure gotchas
+- Supabase free-tier projects auto-pause after ~7 days of inactivity.
+  If a Postgres query fails with "(ENOTFOUND) tenant/user ... not
+  found", check the Supabase dashboard for a "Project paused" banner
+  and click Restore/Resume before assuming it's a credential problem.
