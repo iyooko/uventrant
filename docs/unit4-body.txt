@@ -1,0 +1,803 @@
+Force, Work, Energy and Power
+                                                                                            Based on the
+Introduction                                                                             knowledge you ac-
+                                                                                         quired from your
+In unit 3 you developed the concepts and ideas needed to describe the motion of          lower grades, how
+a moving body. This branch of mechanics is called kinematics. In this chapter,           do you explain
+rather than simply describing the motion, we will consider the forces that cause         force?
+the motion to occur. Treating motion in this way falls within the branch of me-
+chanics called dynamics. In simple terms, a force can be thought of as simply a             What is your con-
+push or a pull, but forces exist in a wide variety of situations in our daily lives and  cept of work and
+are fundamental to the nature of matter and the structure of the universe. In this       energy?
+unit, the different types of forces, Newton's laws of motion and the concept of
+work, energy and power will be discussed in a brief way.
+
+  At the end of this unit, you should be able to:
+       · understand the different types of forces;
+
+       · practically measure forces and differentiate between mass and weight;
+
+       · explain the Newton's laws of motion;
+
+       · Know about work and energy;
+
+       · relate work and power.
+64                                                                                       Unit 4 Force, Work, Energy and Power
+
+           Activity 4.1           4.1 The Concept of Force
+
+              Can a force always    At the end of this section, you should be able to:
+              cause motion? Dis-         · define force, and give examples of forces;
+              cuss in groups and
+              with your teacher.         · practically measure the gravitational force on an object.
+
+                                       From your everyday experience, you have basic understanding of the concept
+                                  of force. Any time the state of motion of an object changes, a force has been
+                                  applied. Force can cause a stationary object to start moving or a moving object
+                                  to accelerate. You exert force to stretch or compress a spring, to throw or kick a
+                                  ball, to pick your books from a table, to fetch water from a river or well etc. In
+                                  mechanics, a force is a push or a pull exerted on a body that changes the state of
+                                  motion of the body. That means force can change the velocity of a body or cause
+                                  deformation by changing its shape or size. The push or pull on an object can
+                                  vary considerably in either magnitude or direction. Because a force is determined
+                                  by both a magnitude and a direction, it is a vector quantity. Forces, like other
+                                  vectors, are represented by arrows and can be added using the familiar head-to-
+                                  tail method or trigonometric methods. Examples of forces include friction force,
+                                  normal force, and the force of gravity.
+
+                                  Contact and Non-Contact Forces
+
+                                  In each of the situations depicted in Figure 4.1, forces are acting. Some are applied
+                                  directly to an object and some act on a body without touching it. Forces that
+                                  involve physical contact between objects are called contact forces, because the
+                                  bodies will experience the force while contact is maintained. However, forces that
+                                  do not involve physical contact between objects are know as non-contact forces.
+                                  Contact forces are the easiest to understand and include the simple push and
+                                  pull that are experienced daily in people's lives. Applied forces, normal forces,
+                                  frictional forces, and spring forces are the types of contact forces.
+
+                                       You might have already an experience that when you bring a piece of iron
+                                  close to a magnet, but without touching it, the piece of iron will be attracted to
+                                  the magnet. This magnetic force is one common example of non-contact force.
+                                  Another example of a non-contact force is the gravitational force between an
+                                  object and the earth. If you throw the object vertically upwards, it falls back to
+                                  earth because of this force.
+4.1 The Concept of Force                                                                                      65
+
+Figure 4.1 Examples of contact forces.
+
+                           Figure 4.2 Examples of non-contact forces.                Exercise 4.1
+
+    Key Concept:                                                                     In unit 2, you have
+                                                                                     already discussed
+    Contact forces involve physical contact between two bodies and the non-          vector and scalar
+    contact forces do not involve any physical contact.                              quantities. There-
+                                                                                     fore, tell whether a
+You might have day to day experience of measuring a force, for example, through      force is a vector or
+observation or by doing it yourself. The most convenient way of measuring a          scalar quantity. How
+force is by using the deformation of a spring. The spring elongates when the force   do you represent it?
+is applied, and a pointer on the scale reads the value of the applied force. The SI
+unit of force is newton and is represented by N.                                     Key Concept:
+
+    Activity 4.2                                                                     Force is a vector
+                                                                                     quantity and is rep-
+        What do the scales on the roadsides or in the bathroom actually mea-         resented as F or
+    sure? Your mass or your weight? Discuss in groups and with your teacher.         simply as bold F, i.e.,
+                                                                                     F
+66  Unit 4 Force, Work, Energy and Power
+
+                                            Figure 4.3 Measuring force.
+
+        Definition:
+        Weight is the magnitude of the gravitational force acting on a body and is
+        also measured in Newton. The gravitational force is directed towards the
+        center of the earth.
+
+    4.2 Newton's Laws of Motion
+4.2 Newton's Laws of Motion                                                                                         67
+
+  At the end of this section, you should be able to:                                     Activity 4.4
+       · define Newton's first, second and third laws of motion;
+                                                                                         What is the relation
+       · explain the dependence of acceleration on net force and mass;                   between the mass
+                                                                                         of a body and its
+       · explain how gravity affects the motion of objects.                              inertia? What is the
+                                                                                         difference between
+Newton's First Law of Motion:                                                            mass and weight?
+    Activity 4.3                                                                         Discuss in groups.
+        Let us say you are riding in a car. If the car comes to a sudden stop,
+    your body tends to keep moving forward. However, when the car starts
+    moving again, your body tends to move backward. What do you think is
+    the reason? Discuss in groups.
+
+Newton's first law of motion is sometimes called the law of inertia. It states that a
+body continues to be in its state of rest or of uniform motion in a straight line un-
+less it is acted on by unbalanced force. Newton's first law of motion explains how
+inertia affects moving and non-moving objects. Inertia is a property of matter
+by which it continues in its existing state of rest or uniform motion in a straight
+line, unless that state is changed by an external force. In other words inertia is the
+tendency of an object to resist any attempt to change its velocity.
+
+Look at the pool balls in Figure 4.4. When a pool player pushes the pool stick
+against the white ball, the white ball is set into motion. Once the white ball is
+rolling, it rolls all the way across the table and stops moving only after it crashes
+into the cluster of colored balls. Then, the force of the collision starts the colored
+balls moving. Some may roll until they bounce off the raised sides of the table.
+Some may fall down into the holes at the edges of the table. None of these motions
+will occur, however, unless that initial push of the pool stick is applied.
+
+Newton's first law of motion defines a special set of reference frames called inertial
+frames. An inertial frame is defined as one in which Newton's first law of motion
+(also called the law of inertia) is valid. Such a reference frame is called an inertial
+frame of reference. If an object does not interact with other objects, it has zero
+acceleration in an inertial frame of reference. Any reference frame that moves
+with constant velocity relative to an inertial frame is itself an inertial frame.
+68  Unit 4 Force, Work, Energy and Power
+
+    Figure 4.4 Pool balls remain at rest until an unbalanced force is applied to them. After
+    they are in motion, they stay in motion until another force opposes their motion.
+
+        Key Concept:
+           Newton's first law:
+
+              · An object at rest remains at rest as long as no net force acts on it.
+
+              · An object moving with constant velocity continues to move with the
+                 same speed and in the same direction as long as no net force acts on
+                 it.
+
+              · Mass is a measure of inertia.
+
+    Mass is a measure of the resistance of an object to change in its state of motion.
+    Mass is an inherent property of an object and is constant everywhere. However,
+    weight is the magnitude of the gravitational force acting on an object and can
+    change from one place to another. Objects with large masses have large inertia
+    and are more resistant to changes in their state of motion.
+4.2 Newton's Laws of Motion                                                             69
+
+Newton's Second Law of Motion
+
+We have discussed Newton's first law which explains that an object either remains
+at rest or moves in a straight line with constant speed when there is no unbal-
+anced force acting on it. But what happens to an object when there is nonzero
+unbalanced force acting on it? This question is answered by Newton's second law
+of motion. To hold an object in your hand, you have to exert an upward force to
+oppose, or "balance," the force of gravity. If you suddenly remove your hand so
+that the only force acting on the object is gravity, it accelerates downward. This
+is one example of Newton's second law, which states, basically, that unbalanced
+forces or net external force causes nonzero acceleration.
+
+    Activity 4.5
+
+        Take a wooden block and place it on a smooth horizontal surface. Push
+    it with some force F. What did you observe? Now increase the force with
+    which you push the wooden block and see what happens. Repeat the
+    activity with even large pushing force. What can you conclude from this
+    activity?
+
+     When you exert some horizontal force F on the block, it moves with some
+acceleration a. If you apply a force twice as great, you find that the acceleration
+of the block doubles. If you increase the applied force to 3F, the acceleration
+triples, and so on. From such observations, we conclude that the acceleration of
+an object is directly proportional to the force acting on it. Consider the example
+of a batter, like the man in Figure 4.5. The harder he hits the ball, the greater will
+be its acceleration. It will travel faster and farther if he hits it with more force.
+
+Activity 4.6
+
+   Take two different wooden (or metal) blocks of different masses and
+place them on a smooth horizontal surface. Push them with the same
+force F. Which block accelerates more? What can you conclude from this
+activity?
+
+     The acceleration of an object is directly proportional to the force acting on it.  Figure 4.5 Hitting a baseball with
+Thus, the greater the mass of an object, the less that object accelerates under the     greater force gives it greater accel-
+action of a given applied force.                                                        eration.
+70                         Unit 4 Force, Work, Energy and Power
+
+                           Key Concept:
+
+                           Newton's second law of motion states that the acceleration of a body is
+                           directly proportional to the net force acting on it and inversely proportional
+                           to the mass of the body.
+
+                           Mathematically, Newton's second law can be expressed as
+
+                           F = ma                                                   (4.1)
+
+                                where F is the force acting on the body, m is the mass of the body , and a is
+                           the acceleration when acted on by the force F .
+
+                                From the above equation, you can see that the unit of force newton can be
+                           expressed in terms of the units of mass, length, and time.
+
+                           1 N = 1kg m/s2                                           (4.2)
+
+                                Therefore, 1 N is defined as the force that, when acting on an object of mass
+                           1 kg , produces an acceleration of m/s2.
+
+    Key Concept:                At this stage, you may be able to guess the gravitational force Fg acting on an
+                           object by applying Newton's second law. However, here, a is the acceleration due
+    The value of the       to gravity. The acceleration due to gravity is denoted by 'g' and has a constant
+    acceleration due       value of 9.8 m/s2 on the surface of the earth and is directed towards the center of
+    to gravity g varies    the earth.
+    with location. For
+    example, the value          Hence, applying Newton's second law, the magnitude of the gravitational
+    of g on the surface    force on an object is given by:
+    of the moon is about
+    1/6th of that on the   Fg = mg                                                  (4.3)
+    surface of the earth.
+    Moreover, the value         This force is directed towards the center of the earth. Fg is also called weight
+    of g will change as    of the object. Weight of a body is represented by 'W'. The above equation can also
+    an object is moved     be written as:
+    further from the
+    earth's surface.       W = mg                                                   (4.4)
+4.2 Newton's Laws of Motion                                                             71
+
+Example 4.1
+
+A force of 10N acts on a block of mass 2kg resting on a smooth horizontal surface.
+What is the acceleration of the block?
+Given: F = 10 N , m = 2 kg
+Required: The acceleration 'a' of the block
+
+Solution: The unbalanced force acting on the block is 10N. From Newton's second
+law of motion we have:
+
+                                                 F = ma
+
+Therefore,                                  10k g m/s2
+                                                2k g
+            a  =             F  =  10N   =              = 5m/s2
+                             m     2k g
+
+The direction of acceleration is the same as the direction of the force.
+
+Example 4.2
+
+A force of 100N acts on a certain object and accelerates it by 2ms/s2 in the direction
+of the force. What is the mass of the object?
+Given: F = 100N , a = 2m/s2
+Required: The mass m of the object.
+
+Solution: The unbalanced force acting on the block is 100N. From Newton's second
+law of motion we have:
+
+                                                 F = ma
+
+Therefore,                                  100kg m/s2
+                                               2m/s2
+            m  =  F          =  100N     =              = 50kg
+                  a             2m/s2
+
+Example 4.3
+
+What is the weight of a body of mass 10kg on the surface of the earth?
+Given: m = 10kg
+Required: The weight 'W' of the body.
+
+Solution: The weight of the body is given by:
+
+Therefore,                               W = mg
+                             W = 10kg × 9.8m/s2 = 98N
+72                                    Unit 4 Force, Work, Energy and Power
+
+Figure 4.6 Action and reaction        Newton's Third Law of Motion
+forces involved when pushing a
+car.                                  Have you ever pushed a wall or your table with your finger tip? Let you do it again
+                                      in a class. What do you feel?
+           Key Concept:
+                                           If you push a wall with your hand with some force, the wall pushes your
+              The action and reac-    hand back with the same force. If you push the wall harder, the wall pushes you
+              tion forces are equal   back with larger force and you may feel pain in your hand. This simple activity
+              in magnitude but        illustrates an important general principle known as Newton's third law of motion.
+              opposite in direc-      In fact, the force with which you push the car is equal in magnitude but opposite
+              tion and they act on    in direction to the force with which the car pushes you back as shown in Figure
+              different objects.      4.6. In general, if F12 is the force exerted by object 1 on object 2 and F21 is the
+                                      force exerted by object 2 on object 1, then,
+
+                                      F12 = -F21  (4.5)
+
+                                      That means F12 is equal in magnitude but opposite in direction to F21. F12 is
+                                      called action force and F21 is called reaction force, though either force can be
+                                      labeled the action or reaction force.
+
+                                      Consider a block of mass m placed on a horizontal table (Fig.4.7 ). What are the
+                                      action and reaction forces?
+
+                                      The action and reaction forces are represented by F12 and F21. Let F12 be the
+                                      force that the block exerts on the table. This force is equal to the weight of the
+                                      block. F12 is directed vertically downwards as shown in the figure. On the other
+                                      hand, the table exerts a force F21 on the block. F21 is directed vertically upwards,
+                                      but has the same magnitude as F12. F21 is also called normal force. However, it
+                                      has to be noted that taking F21 as action force and F12 as reaction force is also
+                                      possible. NewtonâA Z´ s third law of motion states that every action has an equal
+                                      and opposite reaction. This means that forces always act in pairs.
+
+Figure 4.7 Action and reaction
+forces for a block placed on a hori-
+zontal table.
+4.3 Forces of Friction                                                                                       73
+
+                            Figure 4.8 Cars stuck in a frictionless surface          Exercise 4.2
+
+4.3 Forces of Friction                                                               Why is it difficult to
+                                                                                     walk on a smooth
+  At the end of this section, you should be able to:                                 surface? What
+       · define the force of friction;                                               brings a car moving
+                                                                                     along a road to stop?
+       · explain the dependence of friction force on the smoothness and roughness    What keeps you
+          of surfaces;                                                               from slipping when
+                                                                                     you walk? Discuss in
+       · explain the advantage and disadvantage of the force of friction.            groups.
+
+When an object is in motion on a given rough surface, there is resistance to the
+motion of the object from the surface. Such resistance is called force of friction
+and is denoted by 'f'. Forces of friction are very important in our everyday lives.
+They allow us to walk or run and are necessary for the motion of wheeled vehicles.
+
+Why do vehicles easily get stuck in a mud (Fig 4.8)? We classify friction forces in
+to two main types. They are static friction and kinetic friction.
+74                                  Unit 4 Force, Work, Energy and Power
+
+                                    Definition:
+                                    Static friction: is a kind of friction that exists between two surfaces in
+                                    contact when one body tends to slide over the other without moving. It
+                                    requires large force to overcome this friction.
+                                    Kinetic friction: is the friction between two contacting surfaces when one
+                                    of them slides over the other or when one body rolls over the other. Its
+                                    effect on motion is less than that of the static friction.
+
+Figure 4.9 Frictional force oppos-  The magnitude of friction force depends on the value of the normal force and on
+ing motion.                         the nature of the contacting surfaces. In general, friction force is larger between
+                                    rough surfaces than smooth surfaces. The force of friction is directly proportional
+                                    to the normal force.
+
+                                    4.4 The Concept of Work
+
+    Brainstorming                     At the end of this section, you should be able to:
+    Questions                              · define and describe the scientific meaning of work;
+
+    If you carry a sack of                 · describe the quantitative relationship between work, force and displace-
+    teff from your home                       ment;
+    to the market, how
+    much work do you                       · calculate the work done on an object.
+    do?
+    If you push a wall              Scientific Meaning of Work
+    for 3 hours, how                The word work has a variety of meanings in everyday language. In everyday
+    much work do you                sense, the term work means to do something that takes physical or mental effort.
+    do?                             But in physics, work has a distinctly different meaning. Consider the following
+                                    situations:
+
+Figure 4.10 Work is done because         · A student holds up a heavy chair for several minutes.
+the force is applied in the same
+direction as the direction of dis-       · A student carries a bucket of water along a horizontal path while walking at
+placement of the box.                       a constant velocity.
+
+                                    It might surprise you to know that as the term work is used in physics, there is no
+                                    work done on the chair or the bucket, even though effort is required in both cases.
+                                    In physics, work means the use of force to move an object. Not all force that is
+4.4 The Concept of Work                                                               75
+
+Figure 4.11 A force moves an object from point A to point B.
+
+used to move an object does work. For work to be done, the force must be applied
+in the same direction as the direction of displacement of the object. If a force is
+applied in a different direction than the direction of displacement of the object,
+no work is done. Figure 4.10 illustrates this fact. As shown in the Figure, carrying
+a box while walking does not result in work being done. Work is done only when
+the box is lifted up from the ground.
+
+     In physics a force does work on an object if it causes the object to move.
+     Work is done, when a force F is applied to an object and the object moves
+through a displacement S in the direction of force.
+
+                           W = FS                             (4.6)
+
+     where F is the force in the direction of displacement of the object and S is
+the magnitude of the displacement.
+
+Definition:
+Work is a scalar quantity. The SI unit of work is a Newton-meter (N m)
+which is called Joule (J).
+
+Example 4.4
+
+A boy pushed a box by a force of 60 N through a displacement of 12 m on a
+
+horizontal surface. How much work is done by the boy? Assume the force is
+
+parallel to the direction of displacement of the box.
+
+Given: F = 60N ,  S = 12m
+Required: W =?
+76                                   Solution:                             Unit 4 Force, Work, Energy and Power
+
+           Exercise 4.3                                         W = F × S = 60N × 12m
+                                                                   W = 720N m = 720J
+          1. Write the conditions
+              for work done to be    Example 4.5
+              zero.
+                                     How much vertical force is required to lift a load vertically to a height of 3 m, if the
+          2. What will be the
+              work done by your      work done is 600 J?
+              hand if you hold
+              your exercise book     Given: W = 600J ,          S = 3m
+              at 1 m height for two
+              hours?                 Required: F =?
+
+           Key Concept:              Solution:                                               W
+                                                                                F = S
+              One Joule of work is                           W = F × S
+              done when 1New-
+              ton of force moves                             F  =  600J    = 200 J   = 200kg  m
+              an object a displace-                                3m             m           s2
+              ment of 1 meter
+              in the direction of                            =  200  k  g  m2   F = 200N
+              force.                                                       s2
+              1Joule = 1 Newton ×                         F
+              1 meter                                                   m
+
+                                     The force needed to lift a load to a height of 3 m is 200 N.
+
+                                     Key Concept:
+
+                                        Work is the product of a force and the magnitude of displacement in
+                                     the direction of the force.
+
+                                     Work is a transfer of energy from one object to another through the force.
+
+                                        Force does work on an object when the object is displaced in the direc-
+                                     tion of the applied force.
+
+                                     4.5 Kinetic and Potential Energies
+
+                                       At the end of this section, you should be able to:
+                                            · define and use the concepts of kinetic and potential energies;
+                                            · solve problems related to kinetic energy and potential energy of an object.
+4.5 Kinetic and Potential Energies                                                                                       77
+
+In the previous section you have learned about work as the transfer of energy                 Exercise 4.4
+from one object to another through the applied force. In this section you are
+going to learn about kinetic and potential energies. Energy is the capacity to do                What is energy?
+work and is a scalar quantity. Its S.I unit is Joule (J) similar to that of work.             Can you mention
+                                                                                              some forms of
+Kinetic Energy                                                                                energy? How can
+                                                                                              energy transform
+An object in motion has the ability to do work and thus can be said to have energy.           from one form to
+Kinetic energy (Ek ) is the form of mechanical energy possessed by an object due              another?
+to its motion. For example, a rolling ball, a moving car, or a thrown stone possess
+kinetic energy due to their motion. The kinetic energy of an object depends on its
+mass and the speed with which it travels.We define kinetic energy of the object as:
+
+Kinetic         energy =  1   ×  mass  ×  (speed)2                Ek    =  1  m  v  2  (4.7)
+                          2                                                2
+
+Definition:
+Kinetic energy is a scalar quantity and can be described only by its magni-
+tude. Its SI unit is Joule (J)
+
+                                 1J = 1k g m2/s2                                       (4.8)
+
+Example 4.6
+
+A 200 g ball is thrown at a speed of 20 m/s. What is the kinetic energy of the ball?
+
+Given: m = 200g ,         v = 20m/s
+
+Required: Ek =?
+
+Solution:
+Convert the unit of mass from g to kg
+
+                             200g × (1kg )/(1000g ) = 0.2kg
+
+The kinetic energy is
+
+                                 1  mv2     1  × 0.2kg     20 m   2
+                                 2          2                  s
+                          Ek  =          =              ×
+
+                Ek  =  1  × 0.2kg   × 400m2/s2  =   40k g m2/s2      =  40J
+                       2
+78                                                                                      Unit 4 Force, Work, Energy and Power
+
+           Exercise 4.6               Exercise 4.5
+                                         Consider Example 4.6;
+                 What is potential        1. For a fixed speed, if the mass of the ball is doubled, what will be its
+              energy? Mention                 kinetic energy?
+              examples of poten-          2. For a fixed mass, if the speed of the ball is doubled, what will be its
+              tial energy. If you             kinetic energy?
+              lift a box and put it       3. For a fixed mass, if the speed of the ball is tripled (3 times), what will
+              on the top of a shelf,          be its kinetic energy?
+              what type of energy
+              is possessed by the     Example 4.7
+              box? If you stretch a
+              spring, what type of    How fast must a 1 kg ball move in order to have a kinetic energy of 50 J?
+              energy it holds?
+                                      Given: m = 1kg ,        Ek = 50J
+                                      Required: v =?
+
+                                      Solution:
+                                      N.B: The phrase 'how fast' is related to the speed of the ball
+
+                                      Ek           =  1  mv2   v2 = 2×Ek                  v = 2×Ek
+                                                      2                        m                           m
+
+                                                      v=  2×Ek =        2 × 50J  100  k  g  m2  = 10m/s
+                                                            m            1kg =              s2
+
+                                                                                      1k g
+
+                                      Gravitational Potential Energy
+
+                                      Potential energy is the stored energy in an object by a virtue of its position or its
+                                      configuration. There are two types of potential energy. Examples are potential
+                                      energy due to gravity, and elastic potential energy. However, in this section you
+                                      are going to learn gravitational potential energy.
+
+                                      Gravitational potential energy is the energy of an object held in a vertical position
+                                      due to the force of gravity working to pull it down. The gravitational potential
+                                      energy depends the height and mass of an object. The heavier the object and the
+4.5 Kinetic and Potential Energies                                                    79
+
+higher it is above the ground, the more potential energy it holds. The gravitational
+potential energy (Ep ) of an object is given by:
+
+EP = mass × gravitational acceleration × height  Ep = mgh              (4.9)
+
+Exercise 4.7
+
+   Object A has twice the mass of object B. If object B is 4 m above the
+floor and object A is 2 m above the floor, which one has greater potential
+energy?
+
+   If both objects in the question above were lowered by 1 m, would they
+still have the same ratio of potential energies that they had in their original
+positions? Explain your reasoning.
+
+Example 4.8
+
+How much potential energy is possessed by an object of mass 30 kg placed on the
+
+top of 50 m high building? (Use the acceleration due to gravity g = 10 m/s2).
+
+Given: m = 30 kg ,  h = 50m,                  g = 10 m/s2
+
+Required: Ep =?
+
+Solution:
+
+                    Ep  =   mg      h  =  30  kg  ×  10  m   ×  50  m
+                                                         s2
+
+                        Ep  =  15000      kg  m2     =   15000  J
+                                              s2
+
+The potential energy possessed by a 30 kg object at a height of 50 m is 15000 J.
+
+Example 4.9
+
+How high should an object of mass 5 kg be lifted in order to have an energy of 1000
+
+J? (Use the acceleration due to gravity g = 10 m/s2 ).
+
+Given: m = 5 kg ,   Ep = 1000 J ,                 g = 10 m/s2
+
+Required: h =?
+
+Solution:
+80                                               Unit 4 Force, Work, Energy and Power
+
+    Key Concept:                 Ep = mgh               h = Ep
+                                                                     mg
+       Kinetic energy:
+    energy possessed by   Ep =           1000 J     =  1000  kg                     m2  = 20 m
+    an object due to its            5 kg × 10 m/s2                                  s2
+    motion.
+                                                       50  k  g  m
+       Potential energy:                                         s2
+    energy possessed
+    by an object due      This means that an object of mass of 5 kg should be lifted to a height of 20 meters
+    to its position or
+    configuration         in order to have a gravitational potential energy of 1000 J.
+
+    Brainstorming         The sum of kinetic and potential energies is known as Mechanical energy. Thus,
+    Questions             we can express mechanical energy as:
+                          Mechanical Energy = Kinetic Energy + Potential Energy
+       What is power?
+    You and your friend   4.6 Power
+    are given the same
+    work. You com-          At the end of this section, you should be able to:
+    pleted the work in           · define and describe power;
+    3 hours. But your
+    friend completed             · describe quantitative relationships among work, energy and power.
+    the work in one and
+    a half hour. Who has  In the previous section you have learned that work is done by moving an object
+    more power? Men-      parallel to the direction of the force applied. But it is important to consider the
+    tion some examples    time taken to do the work.
+    of power in your
+    daily life.               Definition:
+                              Power is the rate at which work is done or the rate at which energy is being
+                              transferred.
+
+                          power  =  work  done   =  Energy transferred                          (4.10)
+                                    time  taken          time taken
+
+                                          W                E                                    (4.11)
+                                    P = or P =
+                                          t                t
+
+                          Power is a scalar quantity like work and energy. The SI unit of power is J /s
+
+                          (Joule/second) which is called watt (W). 1 w is the power developed when one
+
+                          Joule (1J) of energy is transferred in one second (1 s).
+
+                                          1 W = 1J/s                                            (4.12)
+4.6 Power                                                                                                                81
+
+Example 4.10                                                                                  Exercise 4.8
+
+If a car used up to 1500 J of energy in 5 seconds, what is the power developed by             A machine lifts
+                                                                                              a 100 kg of stone
+the car?                                                                                      to a height of 5 m
+                                                                                              in 2 seconds. Cal-
+Given: E = 1500 J ,              t =5s                                                        culate the power
+                                                                                              developed by the
+Required: P =?                                                                                machine?
+
+Solution:
+
+                              P  =  E  =   1500   J  = 300J /s = 300 W
+                                    t        5s
+
+Example 4.11
+
+What is the power of a water pump that can lift 500 liters of water through a vertical
+
+height of 10 meter in 5 seconds (Take g = 10 m/s2 )? .
+
+Given: m = 500 kg ,              h = 10 m,           t =5s
+
+Required: P =?
+
+Solution:
+
+           =  Ep  =P  =  mgh  =  500   kg  ×  10 m   × 10m  = 10000J /s  = 10000 W  = 10
+               t           t                    s2
+P                                                                                         kW
+                                              5s
+
+The power of a water pump is 10 kW.
+
+Virtual Laboratory
+
+     Click on the following links to perform virtual laboratory on force,
+    work and energy under the guidance of your teacher.
+
+        1. Forces and Motion: Basics PhET Experiment
+        2. Energy Skate Park PhET Experiment
+82  Unit 4 Force, Work, Energy and Power
+
+        3. Hooke's Law PhET Experiment
+
+    Unit Summary
+
+         · In mechanics, a force is a push or a pull exerted on a body that
+            changes the state of motion of the body. That means force can
+            change the velocity of a body or cause deformation by changing its
+            shape or size.
+
+         · Forces can be classified as contact and non-contact forces. Contact
+            forces involve physical contact between two bodies and the non-
+            contact forces do not involve any physical contact
+
+         · Newton's first law of motion, sometimes called the law of inertia,
+            states that a body continues to be in its state of rest or of uniform
+            motion in a straight line unless it is acted on by unbalanced force.
+
+         · An inertial frame is defined as one in which Newton's first law of mo-
+            tion is valid. Any reference frame that moves with constant velocity
+            relative to an inertial frame is itself an inertial frame.
+
+         · Newton's second law of motion states that the acceleration of a
+            body is directly proportional to the force acting on it and inversely
+            proportional to the mass of the body.
+
+         · Action and reaction forces are equal in magnitude but opposite in
+            direction. Work is the product of a force and displacement parallel
+            to the direction of the force applied, or a transfer of energy from one
+            object to another through the force.
+
+         · Kinetic energy (Ek ) is the form of mechanical energy possessed by
+            an object due to its motion.
+
+         · Potential energy is the energy possessed by an object due to its
+            position or configuration.
+
+         · Mechanical energy is the sum of kinetic and potential energies.
+
+         · Power is the rate at which the work is done or the rate at which
+            energy is being transferred.
+4.6 Power                                                                     83
+
+End of Unit Questions and Problems
+Part I: Short answer questions
+
+    1. What is the difference between mass and weight?
+
+    2. State Newton's laws of motion.
+
+    3. What are the action and reaction forces involved when you walk on
+        a surface?
+
+    4. What is the acceleration of a 10 kg block when acted on by a force of
+        50N?
+
+    5. Determine the weight of a 50kg mass on the surface of the earth.
+
+    6. A certain force F accelerates a 25 kg object by 4m/s2. Calculate the
+        magnitude of the force F.
+
+    7. What is frictional force? Explain some of its advantages and disad-
+        vantages.
+
+    8. What is the weight of a 250 kg object on the surface of the moon? The
+        acceleration due to gravity on the surface of the moon is one-sixth
+        of that on the surface of the earth.
+
+Part II: Multiple choice questions
+
+    1. Which of the following units belongs to work?
+        A. kg m/s2
+        B. N/m
+        C. kg m2/s2
+        D. N /m2
+
+    2. A box is pulled from point A to point B by a force of 10 N. If the
+        distance between the points is 6 m, what is the work done?
+        A. 6 J
+        B. 10 J
+        C. 60 J
+        D. 100 J
+84  Unit 4 Force, Work, Energy and Power
+
+        3. Which one of the following objects DOES NOT have gravitational
+            potential energy?
+            A A bottle on the surface of a table
+            B. A ball on the level ground
+            C A stone on the roof of a house
+            D. A fruit on a branch of a tree
+
+        4. A loader lifts a 500 kg stone at a height of 8 m in 2 seconds. The
+            power developed by the loader is (take g = 10m/s2)
+            A. 5000 W
+            B. 20000 W
+            C. 40000 W
+            D. 80 000 W
+
+    Part III: Workout Problems
+
+        1. A physics student does a work on a 2.5 kg curling stone by exerting
+            50 N of force horizontally over a distance of 2 m. Calculate the work
+            done by the student on the curling stone.
+
+        2. Calculate the kinetic energy of the following objects.
+
+              (a) A man of mass 50 kg running at a speed of 20 m/s
+             (b) A 200 g of bullet fired at a speed of 300 m/s
+              (c) A car of mass 1000 kg travelling at 80 meter per second
+
+        3. Calculate
+
+              (a) The potential energy of 10 kg stone placed at a height of 10 m
+                   above the ground.
+
+             (b) The position of the 10 kg stone if it possesses a potential energy
+                   of 400 J.
+
+        4. A crane is capable of doing 1.5 × 105 J of work in 10 seconds. What is
+            the power of the crane in watts?
+Unit 5                                                                                 Brainstorming
+                                                                                       Questions
