@@ -1,0 +1,278 @@
+      · The increased distance over which the force is applied as the wheel turns
+         results in a more powerful force on the axle, which moves a shorter distance.
+
+      · The larger the diameter of the wheel, the less effort you need to turn it, but
+         you have to move the wheel a greater distance to get the same work done.
+
+     There are two basic types of wheel and axle in simple machines.
+
+     1. A machine where the force is applied to the axle. Applying a large force to
+         the axle makes the wheel go faster. The mechanical advantage is less than
+         one and the output force is less than the input force. Everyday examples of
+         this type of wheel and axle include:
+
+     · Bicycle    · Electric fan
+     · Car tires
+
+     2. A machine where the force is applied to the wheel. When you apply a small
+         force to the wheel, it travels a longer distance and creates a stronger force on
+         the axle. In this method the effort (input force) has to move a long distance,
+5.5 Mechanical Advantage, Velocity Ratio and Efficiency of Simple Machine                   111
+
+    whereas the load (output force) moves a small distance. This is because the
+    circumference of the wheel is much larger than the circumference of the
+    axle. This is helpful to lift large loads. Everyday examples of this type of
+    wheel and axle include:
+
+           · Screwdriver                                         · Water wheel
+           · Drill                                               · Doorknob
+           · Windmill                                            · skateboard
+
+     In windlass you can wrap a rope around a supported wheel and apply an                  Figure 5.20 Wheel and axle (input
+effort to the end of the rope. This results in rotation of the wheel and axle. In this      force is used to turn the axle).
+method the effort has to move a long distance, whereas the load moves a small
+distance. This is because the circumference of the wheel is much larger than the                       Exercise 5.15
+circumference of the axle. This is helpful to lift large loads.
+
+     In other devices, the input force is applied to turn the axle and the output           1. The diameter of the
+force is exerted by the wheel. Then the mechanical advantage is less than one                   wheel is 20 times
+and the output force is less than the input force. A ferries wheel and a fan are                greater than the
+examples of this type of wheel and axle.                                                        diameter of the axle.
+                                                                                                What is the mechan-
+     The mechanical advantage of the wheel and axle is given by:                                ical advantage of
+                                                                                                this wheel and axle
+                                                        L                           (5.17)      system?
+                                             AM A =
+                                                                                               Exercise 5.16
+                                                        E
+                                                                                            1. What is a pulley?
+     The velocity ratio (V.R) of the wheel and axle is the ratio of the radius of the       2. List different types
+wheel to the radius of the axle. If R is the radius of the wheel and r is the radius of
+the axle, then the wheel covers a distance 2R and the axle travels a distance of                of pulleys?
+2r .                                                                                        3. What is the purpose
+
+                   V.R =   distance moved by the              effort   =  2R  =  R  (5.18)      of using fixed and
+                           distance moved by the              load        2r     r              movable pulleys?
+
+If  there  is  no  energy  losses,  V .R  =  M.A  =  I  M  A  =  R  .
+                                                                 r
+
+The Pulley System
+112                                                   Unit 5 Simple Machines
+
+     At the end of this section, you should be able to:
+          · define a pulley;
+          · list different types of pulleys;
+          · calculate the mechanical advantage of pulleys;
+          · construct different pulley systems using materials in your local area.
+
+     There are different kinds of pulleys. They are:
+
+     1. Fixed pulley    3. Compound pulley
+     2. Movable pulley
+
+     Definition
+     A pulley is a circular body (wheel) with groove surface and is free to rotate
+     about its center.
+
+     Figure 5.21 A fixed pulley, A movable pulley and A compound pulley.
+5.6 Designing Simple Machine                                                                                        113
+
+     A fixed pulley: comprises a fixed axle with the rope looped over the top. A          Activity 5.10
+fixed pulley is used to change the direction of the force. A fixed pulley is the only
+pulley that when used individually, uses more effort than the load to lift the load    1. In a compound
+from the ground. The fixed pulley when attached to an unmovable object e.g.                pulley discuss the
+a ceiling or wall, acts as a first class lever with the fulcrum being located at the       purposes of a fixed
+axis but with a minor change, the bar becomes a rope. The advantage of the                 pulley and a mov-
+fixed pulley is that you do not have to pull or push the pulley up and down. The           able pulley?
+disadvantage is that you have to apply more effort than the load.
+                                                                                       2. Construct or design
+     A movable pulley: In this type of pulley the axle is free to move up and down.        pulley systems with:
+For a movable pulley if one end of the rope is fixed, applying an effort to the other          a) V.R = 3
+end of the rope will effectively provide about 2 times a force. A movable pulley               b) V.R = 4
+has a V.R = 2. That is in order to lift the load 1m you would have to pull 2 m of the          c) V.R = 5
+rope through the pulley. The main disadvantage of a movable pulley is that you                 d) V.R = 6
+have to pull or push the pulley up or down. The main advantage of a movable
+pulley is that you use less effort to pull the load.
+
+     For both a fixed and a movable pulley there are energy losses due to friction.
+As the result mechanical advantage (M.A) is always less than the velocity ratio
+(V.R).
+
+     A compound pulley: is the combination of a fixed and a movable pulley. This
+is sometimes called a block and tackle. A combined pulley makes life easier as
+the effort needed to lift the load is less than half the weight of the load. The
+main advantage of this pulley is that the amount of effort is less than half of the
+load. The main disadvantage is it travels a very long distance. Figure 5.21 shows
+different pulley types.
+
+5.6 Designing Simple Machine
+
+Now you are familiar with six kinds of simple machines and their mechanical
+advantages. Moreover you have observed the working conditions of people in
+your community. There are many activities which need simple machines to make
+work easier. For example: people in your community are lifting a bucket of water
+from a deep well and are carrying big loads without the help of simple machines
+and so on.
+114                                                            Unit 5 Simple Machines
+
+     1. List activities which need simple machine in your community;
+
+     2. Prioritize and select one activity in group,
+
+     3. Collect the necessary materials,
+
+     4. Design a machine that includes at least two simple machines.
+
+     Unit Summary
+
+     · A simple machine (compound machine) is a device that makes doing
+       mechanical work easier.
+
+     · Machines can be classified as direction changers, force multipliers
+       and speed or distance multipliers.
+
+     · There are six different types of simple machines (inclined plane,
+       wedge, screw, lever, wheel and axle, and pulley).
+
+     · The force put into a machine is called the effort.
+
+     · Work input to a machine = effort × distance moved by the effort.
+
+     · Work output from a machine = load × distance moved by the load.
+
+     · AMA= load/effort.
+
+     · V.R=distance moved by effort/distance moved by the load.
+
+     · Efficiency () = M .A/V.R.
+
+     · If there is no energy losses, AM A = I M A = V.R.
+
+     · There are three classes of levers depending on the relative position
+       of load, fulcrum and effort.
+
+     ·  For  a  lever  the  AMA=load/effort  and  V .R  =  dE  .
+                                                           dL
+
+     · For an inclined plane AMA=load/effort.
+
+     · If we assume there is no energy losses in an inclined plane then
+       V.R = I M A = length of the slope (l )/height of the slope (h)
+
+     · For a wedge AMA= the force applied to the object being split
+       apart/the force applied to the top surface of the wedge.
+5.6 Designing Simple Machine                                                            115
+
+· If we assume there is no energy losses on the wedge, V.R = I M A =
+  penetration length (l )/wedge thickness (t ).
+
+·  For  screw  I  M  A  =  d   ,  where  d  is  the  average  diameter  of  the  screw
+                            p
+
+   and p is the peach.
+
+· For wheel and axle, AMA=load/effort and V.R=radius of the wheel/ra-
+  dius of the axle.
+
+· There are three different kinds of pulley systems: fixed, movable and
+  compound.
+
+· For a pulley, AMA=load/effort and V.R = IMA= N (number of sections
+  of ropes used to lift the load)
+
+End of Unit Questions and Problems
+
+Part I: Multiple choice
+
+    1. Which one is NOT correct about simple machine?
+        a) Machines help us to make work easier
+        b) Machines create energy to help us
+        c) Machines act as force multipliers
+        d) Machines act as speed multipliers
+
+    2. Which one of the following is the purpose of a simple machine?
+        a) Increasing volume
+        b) Changing mass
+        c) Multiplying energy
+        d) Multiplying force
+
+    3. If a machine raises a load to height of 8 m when effort is moved by
+        2m, then the machine is
+        a) Distance multiplier
+        b) Force multiplier
+        c) Both force and speed multiplier
+        d) Direction changer
+
+    4. An effort of 30 N is applied on a machine to raise a load of 150 N. By
+        how much does the machine multiply the force?
+116  Unit 5 Simple Machines
+
+             a) 3
+             b) 5
+             c) 7
+             d) 95.
+
+         5. A machine used 50 N effort through a distance of 8 m in order to lift
+             a load of 100 N through a distance of 4 m. What is the efficiency of
+             the machine?
+             a) 70%
+             b) 80%
+             c) 90%
+             d) 100%
+
+     Part II: II. Write true if the statement is correct and false if the statement
+     is wrong.
+
+         1. In real world there is a machine which is 100% efficient.
+
+         2. Efficiency is the ratio of work input to work output.
+
+         3. A fixed pulley is used to multiply a force.
+
+         4. Wedge is a double inclined plane.
+
+         5. The separation between each thread in the screw is known as a pitch.
+
+     Part III: Work out
+
+         1. A simple wheel and axle is used to lift the bucket of water out of a
+             well. The radii of the wheel and axle are 30 cm and 5 cm respectively.
+             Determine:
+             a) The velocity ratio
+             b) The effort required to lift a load of 40 N assuming no energy losses.
+             c) The efficiency if the actual effort required is 20 N.
+
+         2. A block of weight 6000 N is pushed up the slope by a force of 300 N.
+             Assume there is no energy losses. Determine:
+             a) The actual mechanical advantage
+             b) The velocity ratio
+             c) The length of the slope if the height of the slope is 10 m.
+5.6 Designing Simple Machine                                                    117
+
+    3. A 12 cm long and a 3 cm wide wooden wedge is pushed into a soft
+        wood block. Calculate:
+        a) The velocity ratio of the wedge.
+        b) The load on the soft wood if the effort applied is 20 N (assume
+        there is no energy losses).
+
+    4. What is the mechanical advantage of a lever that can lift 100 N load
+        with an input force of 20 N?
+
+    5. A single movable pulley is being used to move a 140 N load. The
+        pulley is a little dirty, so it adds another 5 N of frictional force.
+        a) Can this load be moved with a 75 N input force? Explain your
+        answer.
+        b) Would a single fixed pulley work? Explain your answer.
+
+Part IV: Short answer questions
+
+    1. List six types of simple machines.
+
+    2. Define the terms: effort, load, work input, work output, AMA, V.R,
+        and efficiency.
+
+    3. For every simple machine AMA< IMA. Why? Explain it.
+
+    4. Describe the three classes of lever and give practical example of each.
+        Give two examples of wedges.

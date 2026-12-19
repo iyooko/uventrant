@@ -1,0 +1,330 @@
+120  Unit 6 Mechanical Oscillation and Sound Wave
+
+     At the end of this unit, you should be able to:
+          · understand the oscillation of strings, pendulum, and a spring-mass sys-
+             tem;
+
+          · know the propagation of different types of waves;
+
+          · distinguish between different types of waves;
+
+          · estimate the speed of sound in different media and at different tempera-
+             ture.
+
+     6.1 Common Characteristics of Waves
+
+       At the end of this section, you should be able to:
+            · define the common characteristics of waves such as period, frequency,
+               wavelength and amplitude;
+
+            · describe terms like crest, trough and wave speed;
+
+            · relate wave frequency, period, wavelength, and velocity;
+
+            · solve problems involving wave properties.
+
+          There are common terms such as period, frequency, amplitude, wave speed
+     and wavelength that are used to explain periodic motion. These are common
+     characteristics that all waves share and are discussed below.
+
+     Rest position: Rest position is the undisturbed position of particles when they
+     are not vibrating.
+     Displacement: Displacement is the distance that a certain point in the medium
+     has moved from its rest position.
+     Trough: Trough is the lowest point below the rest position.
+     Crest: Crest is the highest point above the rest position.
+     Period (T): Period, denoted by symbol T, is the time for one complete cycle of the
+     periodic motion. It is also defined as the time taken for one complete wave to
+     pass a given point.
+
+     Frequency (f ): Frequency, denoted by symbol f, of a wave is defined as the num-
+     ber of complete waves passing a given point per unit time. The higher the fre-
+6.1 Common Characteristics of Waves                                                                          121
+
+quency, the greater the number of waves per second. A common unit for fre-
+quency is one cycle per second. This is defined as one Hertz (Hz).
+
+                                            1Hz=1 cycle/s.
+
+Amplitude (A): Amplitude is defined as the maximum displacement from equi-
+librium position. Amplitude is denoted by the symbol A and measured in meters
+(m).
+
+Wave speed (v): Wave speed is defined as the distance the wave travels in one
+second. It is denoted by the symbol v and like all speeds it is measured in meter
+per second.
+
+Wavelength (): Wavelength is defined as the distance between identical points
+on adjacent waves. For example, the distance between two adjacent crests or
+troughs of a wave is one wavelength. Wavelength is denoted by Greek letter 
+(lambda).
+
+                                 Figure 6.1 Characteristics of wave.                 Key Concept:
+Next, we illustrate the relation between period, frequency, wavelength and wave
+speed. We begin with simple question. What does it mean by a wave of frequency       Period, Frequency,
+1Hz, 2Hz, 3Hz, etc? If you consider a wave with a frequency of 2 Hz this would       Amplitude, Wave
+mean 2 waves passing a point per second. This implies that each wave would           speed, and Wave-
+take 0.5 second to pass the point. Therefore, the period of the wave is 0.5 second.  length are common
+Hence, the period is the reciprocal of the frequency.                                characteristics of all
+                                                                                     waves.
+     1                                               1               (6.1)
+f=                                   or T =
+
+     T                                               f
+
+In terms of wavelength and frequency, wave speed can be written as,
+122                           Unit 6 Mechanical Oscillation and Sound Wave
+
+                              wave speed = frequecy × wavelength  v =  × f  (6.2)
+
+     Brainstorming            6.2 String, Pendulum and Spring
+     Question
+                                At the end of this section, you should be able to:
+     Find a string or                · calculate the period of simple pendulum of a given length;
+     rope in your locality.          · compute the period of oscillation of a spring mass system on smooth
+     Stretch the string or              horizontal surface;
+     rope by fixing one of           · define Hooke's law;
+     its ends with a fixed           · practically measure the periods of simple pendulum of a given length and
+     pole and holding                   spring mass system in a laboratory or class;
+     the other end with              · calculate the value of the acceleration due to gravity in your locality.
+     your hand. We say
+     that the string is in
+     equilibrium. Now,
+     flick the string either
+     up or down. What
+     do you observe?
+
+     Activity 6.1                                                 Figure 6.2 Pulsed string wave.
+                              If you flick the string once either up or down, a single traveling disturbance is
+     Poke a stick into        created. This single disturbance propagation is called pulse. The pulse moves
+     water contained in       horizontally along the string while the particles of the string moves up and down
+     a dish. What do you      at right angles to the horizontal motion of the pulse. Wave is comprised of a
+     observe? Instead         series/train of pulses traveling in a medium.
+     of poking the stick
+     into the water once,
+     continuously move
+     it in and out. Now
+     what do you ob-
+     serve? Discuss the
+     phenomena with
+     your friends and
+     your teacher.
+6.2 String, Pendulum and Spring                                                    123
+
+                               Figure 6.3 Particle and wave motion.
+
+Periodic motion
+
+A to-and-fro movement that repeats itself over and over in a fixed time interval
+is referred to as periodic motion. The beating of your heart, the ticking of a
+clock, and the movement of a child on a swing are familiar examples. One of the
+key characteristics of a periodic system is the time required for the completion
+of one cycle of its repetitive motion. A swinging simple pendulum is another
+example of periodic motion. A simple pendulum consists of a point mass (the
+bob) suspended by a massless, un-stretchable string.
+
+                           Figure 6.4 Schematics of simple pendulum.
+     If the pendulum is displaced from equilibrium, it swings back and forth, and
+its motion is periodic.
+
+     A simple pendulum is defined to have an object that has a small mass, also
+known as the pendulum bob, which is suspended from a light wire or string, such
+124                           Unit 6 Mechanical Oscillation and Sound Wave
+
+     as shown in Figure 6.4.
+
+     The period of a simple pendulum is given by
+
+                              T = 2 L                               (6.3)
+                                          g
+
+          where, L is the length of the simple pendulum and g is the acceleration due to
+     gravity. This result is interesting because of its simplicity. The only parameters
+     that affect the period of a simple pendulum are its length and the acceleration
+     due to gravity. The period is completely independent of other factors, such as
+     mass. If the length of a pendulum is precisely known, it can actually be used to
+     measure the acceleration due to gravity.
+
+     Example 6.1
+
+     What is the period of a simple pendulum with length 50 cm? Use the acceleration
+     due to gravity g = 9.8m/s2
+     Given: L = 50 cm = 0.5m, g = 9.8m/s2
+     Required: T =?
+
+     Solution:
+     The period of a simple pendulum is given by
+
+                                                    T = 2 L
+                                                                 g
+
+     Substituting the values of L and g and using =3.14 we have,
+
+                              T = 2    0.5m       =  1.42s
+                                     9.8m/s2
+
+     Example 6.2
+
+     A simple pendulum has a length of 100 cm and oscillates periodically with a period
+
+     of 0.65 s at a certain place. What is the value of the acceleration due to gravity at
+
+     that place?
+
+     Given: L = 100 cm = 1m,  T = 0.65
+
+     Required: T =?
+6.2 String, Pendulum and Spring                                                                                   125
+
+Solution:                                                                                Key Concept:
+From the expression of the period of a simple pendulum,
+                                                                                         The period of a
+                                 T = 2 L                                                 simple pendulum
+                                             g                                           depends only on
+                                                                                         its length and the
+The acceleration due to gravity at that place is given by                                acceleration due to
+                                                                                         gravity. It does not
+g=  2  2                           2    2                                                depend on the mass
+    T                            0.65s                                                   of the bob.
+        L=                               × 1m = 9.47m/s2
+
+Activity 6.2
+
+   Use a simple pendulum to determine the acceleration due to gravity
+g in your locality. Cut a piece of string that is about 1m long and attach
+a metal ball (or any small object of high density) to the end of the string.
+Starting at an angle of less than 10o, allow the pendulum to swing. Using
+stopwatch, measure the period of the simple pendulum for 10 complete
+oscillations and calculate g. How accurate is this measurement? How
+might it be improved?
+
+The simple spring
+
+We are all familiar with a spring. Suppose an object of mass m is attached to one
+end, while the other end of the spring is held fixed. The object has an equilibrium
+position, call it x = 0, and this is the position where the spring is neither stretched
+nor compressed. If the object is displaced away from x = 0 (either stretched or
+compressed) and released, it will undergo a to and fro motion about x = 0. This is
+another example of periodic motion. In this case, x is the distance by which the
+spring is either stretched or compressed and is measured from the equilibrium
+position.
+
+     If the object is displaced form x = 0, the spring pulls (or pushes) it back to the
+equilibrium position (x = 0). Thus, the spring produces a restoring force denoted
+by Fres. The restoring force is related to the extension of the spring by HookâA Z´ s
+law. Thus, HookâA Z´ s law is stated as, 'The restoring force (or the force exerted
+by the spring) is directly proportional to the displacement of the object from the
+equilibrium position x'. Mathematically,
+126  Unit 6 Mechanical Oscillation and Sound Wave
+
+     Fres = -k x                                                              (6.4)
+
+          where, k is a proportionality constant called the spring constant (or stiffness)
+     of the spring. Its SI unit is N/m (Newton per meter). The negative sign indicates
+     that the restoring force always acts opposite to the direction of motion or displace-
+     ment of the spring-mass system. The restoring force Fres is equal in magnitude
+     and opposite in direction to the applied force that causes the displacement. That
+     is,
+
+     Fapp = -Fres = -(-k x) ,                                                 (6.5)
+              Fapp = kx
+
+          where, Fapp is the applied force on the spring.
+          The force exerted by the spring is a restoring force. No matter which way the
+     object is displaced from equilibrium, the spring force always acts to return the
+     object to equilibrium.
+          If k is large, then the spring is stiff and produces a lot of force for a small
+     displacement. If k is small, then the spring is said to be loose and doesn't pull
+
+     Figure 6.5 Demonstration of Hooke's law using displacement of a spring.
+6.2 String, Pendulum and Spring                                                                                 127
+
+back with much force. The spring constant k can be measured by applying a force        Activity 6.3
+(Fapp ) and measuring how much the spring stretches (x). Then k = Fapp /x and
+has units of force/distance (N/m).                                                     Discuss different
+                                                                                       examples of spring
+     An oscillating object moves repeatedly one way and then in the opposite           by bringing them to
+direction through its equilibrium position. The displacement of the object (i.e.,      class. Which springs
+distance and direction) from equilibrium continually changes during the mo-            are stiffer and which
+tion. In one full cycle after being released from a non-equilibrium position, the      ones are loose?
+displacement of the object:
+                                                                                       Key Concept:
+     · decreases as it returns to equilibrium
+                                                                                       The force exerted
+     · reverses and increases as it moves away from equilibrium in the opposite        by the spring is
+        direction                                                                      a restoring force.
+                                                                                       No matter which
+     · decreases as it returns to equilibrium                                          way the object is
+                                                                                       displaced from equi-
+     · increases as it moves away from equilibrium towards its starting position.      librium, the spring
+                                                                                       force always acts to
+Now, suppose the cart is released from rest at the location x = A. As indicated        return the object to
+in Figure 6.6, the spring exerts a force on the cart to the left, causing the cart to  equilibrium.
+accelerate toward the equilibrium position. When the cart reaches x = 0, the net
+force acting on it is zero. Its speed is not zero at this point, however, and so it
+continues to move to the left. As the cart compresses the spring, it experiences a
+force to the right, causing it to decelerate and finally comes to rest at x = -A. The
+spring continues to exert a force to the right; thus, the cart immediately begins to
+move to the right until it comes to rest again at x = A, completing one oscillation
+in the time T.
+
+     From Figure 6.6:
+
+  (a) The mass is at rest position and at its maximum positive value of x. Its veloc-
+        ity is zero, and the force on it points to the left with maximum magnitude.
+
+  (b) The mass is at the equilibrium position of the spring. Here the speed has its
+        maximum value, and the force exerted by the spring is zero.
+
+   (c) The mass is at its maximum displacement in the negative x direction. The
+        velocity is zero here, and the force points to the right with maximum mag-
+        nitude.
+
+  (d) The mass is at the equilibrium position of the spring, with zero force acting
+        on it and maximum speed.
+128                                                         Unit 6 Mechanical Oscillation and Sound Wave
+
+     Exercise 6.1
+
+     A block of mass
+
+     4kg is connected
+
+     to the free end of
+
+     a spring and un-            Figure 6.6 A mass attached to a spring undergoes periodic motion about x = 0.
+
+     dergoes periodic
+
+     motion with period            (e) The mass has completed one cycle of its oscillation about x = 0.
+
+     of      s  .  Compute  the       The period of an object of mass m attached to a spring of spring constant k is
+         10                      given by
+
+     spring constant of
+
+     the spring in N/m.
+
+                                                            T = 2 m            (6.6)
+                                                                         k
+     Key Concept:
+                                 where, m is the mass of the object and k is the spring constant of the spring. It
+     The period of a
+     spring mass sys-            can be seen that the period only depends on the mass and the spring constant (or
+     tem oscillating on a
+     smooth horizontal           stiffness) of the spring.
+     surface depends
+     on the mass and             Example 6.3
+     the stiffness (spring
+     constant) of the            A block of mass 2kg is connected to the free end of a spring with a spring constant
+     spring.
+                                 of 200 N/m. Compute the period of the block.
+
+                                 Given: m = 2kg ,           K = 200N /m
+
+                                 Required: T =?
+6.3 Propagation of Waves and Energy Transmission                                       129
+
+Solution:
+From the period of an object of mass m attached to a spring of spring constant k,
+

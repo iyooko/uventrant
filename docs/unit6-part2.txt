@@ -1,0 +1,500 @@
+       T = 2 m
+                    k
+
+T = 2     2k g  =  2   1 2 
+       200N /m        100 s = 10 s = 5 s
+
+6.3 Propagation of Waves and Energy Transmission
+
+  At the end of this section, you should be able to:
+       · differentiate between mechanical, electromagnetic, longitudinal, and
+          transverse waves;
+
+       · give examples of mechanical, electromagnetic, longitudinal, and trans-
+          verse waves;
+
+       · describe the propagation of waves practically using string and water.
+
+     A wave is a disturbance propagation in space or in matter. A musician's instru-
+ment creates waves that carry sound to your ears. Dialing a cell phone to call a
+friend sends microwaves from the cell phone antenna; the microwaves carry the
+signal containing your voice to your friend. Similarly, when you throw a stone into
+a pond, the energy of the falling stone creates waves in the water that carry the
+energy to the edge of the pond. Do you think waves require material medium for
+their propagation? In this section we see that some waves need material medium
+for their propagation, while others do not need material medium. Waves that re-
+quire material medium for their propagation are called Mechanical waves. Other
+types of waves known as electromagnetic waves do not need material medium
+for their propagation.
+
+     Mechanical waves travel through a material as a vibration of the particles of
+the material (water, wood, air, etc.). It is these vibrations that form the wave. All
+mechanical waves require a medium to travel through. Examples of mechanical
+waves include sound waves, water waves, waves in strings, etc.
+
+     Electromagnetic waves do not require a medium to travel through. They
+are comprised of vibrating electric and magnetic fields and there are no particle
+130                         Unit 6 Mechanical Oscillation and Sound Wave
+
+     Key Concept:           vibrations at all. This means electromagnetic waves are able to travel through a
+                            vacuum. Examples of electromagnetic waves include light, radio waves, x-rays etc.
+     All mechanical
+     waves require a             The above discussion of wave propagation is depending on whether the waves
+     medium to travel       require a material medium for their propagation or not. It is also possible to
+     through. Electro-      explain about wave propagation depending on the relation between the direction
+     magnetic waves         of propagation of the wave and the direction of vibrations of the particles of the
+     do not require a       medium. On this basis, waves can be classified as transverse and longitudinal
+     medium to travel       waves.
+     through.
+                            Transverse and Longitudinal Waves
+     Key Concept:           A transverse wave is a wave where the direction of propagation of the wave
+                            is perpendicular to the direction of vibrations of particles of the medium. In
+     In a transverse wave,  other words, in transverse waves, the directions of the particles' vibrations are at
+     the displacement of    right angles to the direction of energy transfer (wave movement). Examples of
+     individual particles   transverse waves include all electromagnetic waves, waves on strings etc. Figure
+     is at right angles     6.7 shows a transverse wave on the string. To generate such a wave, start by tying
+     to the direction of    one end of a long string or rope to a wall. Pull on the free end with your hand,
+     propagation of the     producing a tension in the string, and then move your hand up and down. Note
+     wave.                  that the wave travels in the horizontal direction, even though your hand oscillates
+                            vertically about one spot. The displacement of particles in a string is at right
+                            angles to the direction of propagation of the wave.
+
+                                                  Figure 6.7 Example of transverse wave on a string.
+                                 In longitudinal waves the direction of propagation of the wave (the direction
+                            of energy transfer) is parallel to (in the same direction as) the direction of vibra-
+                            tions of particles of the medium. This means, the vibrations are forward and
+                            backward along the wave. Examples of longitudinal waves include sound waves,
+                            pressure waves, etc. Propagation of longitudinal waves results in the areas of
+                            compressions and rarefactions. Compressions refer to regions where the particles
+                            are pushed together whereas, rarefactions refer to regions where the particles
+6.4 Sound Waves                                                                                                  131
+
+move apart (see Figure 6.8 ). Compressions and rarefactions can be considered           Key Concept:
+as the longitudinal version of a crest and a trough, respectively. Moreover, if the
+medium of propagation is gas, compressions and rarefactions can be taught of as         A transverse wave
+regions of high and low pressures, respectively.                                        is a wave where the
+                                                                                        direction of propa-
+                           Figure 6.8 Illustration of longitudinal wave.                gation of the wave
+                                                                                        is perpendicular to
+6.4 Sound Waves                                                                         the direction of vi-
+                                                                                        brations of particles
+  At the end of this section, you should be able to:                                    of the medium. In
+       · identify sources of sound wave and explain how sound is produced;              longitudinal waves
+       · compare the speed of sound in different materials;                             the direction of
+       · determine the speed of sound in air at a given temperature;                    propagation of the
+       · explain reflection, refraction, diffraction, and interference of sound waves.  wave is parallel to
+                                                                                        the direction of vi-
+     Have you ever tried to play a "guitar" or "kirar"? When you strike each string,    brations of particles
+it starts to vibrate and as a result you hear a musical sound. When a tuning fork is    of the medium.
+struck against a hard object, the prongs vibrate (move backward and forwards).
+The vibrations travel away from the tuning fork as a wave called sound wave.
+
+     Sound is one of the most common phenomenon in nature. You hear different
+sounds throughout the day. The sound of cars, barking of dogs, friends chatting, a
+teacher talking and music are some examples of sound. All the above mentioned
+sounds stimulate your ears and make you recognize the sources of sound and the
+messages sent through sound. In this topic, we explain what a sound is, produc-
+tion and propagation of sound, speed of sound in different media, and reflection
+of sound (echo).
+
+     Sound carries energy and loses its energy as it travels. Our ears are designed
+by nature to pick up sound transmitted through different materials. Like other
+waves, sound has the properties of frequency, wavelength, amplitude, and speed.
+132                                                                            Unit 6 Mechanical Oscillation and Sound Wave
+
+           Activity 6.4              Production and Propagation of Sound
+
+              Take different ma-     Sound wave is the most common example of longitudinal waves. They travel
+              terials such as a      through any material medium with a speed that depends on the properties of the
+              whistle, a ruler, a    medium. As the wave travels through air, the elements of air vibrate to produce
+              tuning fork, etc from  changes in density and pressure along the direction of motion of the wave. Sound
+              your locality and      is generated by the series of vibrations of an object. Every source of sound is in a
+              produce a sound        state of vibration.
+              using them. Explain
+              how each material          Activity 6.5
+              produces sound.
+              How does the sound             Tie a pith ball with a thread and suspend it from any height. Bring a
+              reach your ears?           tuning fork and touch the pith ball with it. What do you observe? Strike
+              Explain and confirm        the tuning fork with a rubber hammer or on a table edge and touch the
+              that sounds are pro-       pith ball. What do you observe? What does this show?
+              duced by vibrating
+              objects.                    When you touch the pith ball with a tuning fork, nothing happens to the pith
+                                     ball. Now strike the tuning fork by the hammer on the prong by holding on its
+                                     stem. Then touch the pith ball with the fork, you can see the pith ball will fling
+                                     away. This shows that the energy on the prong is transferred to the pith ball, and
+                                     the pith ball starts to vibrate.
+
+                                          All the sounds you hear are produced by a vibrating object. The air near the
+                                     vibrating object is set in motion in all directions. The produced sound travels in
+                                     every direction, in the form of energy and reaches your ear.
+
+                                         Activity 6.6
+
+                                             This activity shows the transmission of sound through solids. Two
+                                         students sitting at the two ends of a table will do this activity. Let one
+                                         student from one end scratch the table with his/her finger nail slightly
+                                         while you are sitting on another end of the table and hearing. Have you
+                                         heard the scratch or not? Now let the other student who is sitting place
+                                         his/her ear against the table while you are scratching. Ask the student who
+                                         has placed his/ her ear against the table, what he/she has heard. Can you
+                                         tell the difference? What do you conclude from this activity?
+
+                                          The material through which the sound travels and reaches your ear is called a
+                                     medium. Sound needs material medium for its transmission. For example, being
+                                     in a classroom you hear the school bell ringing, student shouting in a field, or
+                                     an ambulance siren. All these sounds travel and reach your ear using air as a
+6.4 Sound Waves                                                                                                133
+
+medium.                                                                               Key Concept:
+
+Speed of Sound                                                                        Sound is generated
+                                                                                      by a series of vibra-
+Have you ever compared the speed of sound and light? Exercise 6.2 helps you           tions of particles.
+compare the two.                                                                      Every source of
+                                                                                      sound is in a state of
+     The speed of sound waves in a medium depends on the compressibility and          vibration.
+density of the medium. This means that sound has different speed in different
+media. The speed of sound in air is about 331 m/s at 0oC . The speed of sound in      Exercise 6.2
+air, v at any temperature Tc can be calculated as
+                                                                                      During a thunder-
+                 v = 331m/s  1   +             Tc           (6.7)                     storm you may see
+                                             273oC                                    a distant lightning
+                                                                                      flash some seconds
+     where 331m/s is the speed of sound at 0oC and Tc is the air temperature in de-   before you hear
+gree Celsius. The speed of sound in liquids and solids is not affected significantly  the thunder. What
+by the change in temperature, but affected by their body structure.                   do you think is the
+                                                                                      reason?
+Example 6.4
+                                                                                      Exercise 6.3
+What is the speed of sound in air at 20oC ?
+Given: Tc = 20oC                                                                      During rainy season
+Required: v =?                                                                        it is common to
+                                                                                      hear thunderstorms.
+Solution:                                                                             Can you estimate
+The speed of sound at temperature Tc is given by:                                     the distance to the
+                                                                                      thunderstorm? Hint:
+                 v = 331m/s                  1  +    Tc                               Count the number
+                                                   273oC                              of seconds between
+                                                                                      seeing the flash of
+                 v = 331m/s  1+  20oC               343m/s                            lightning and hear-
+                                 273oC                                                ing the thunder and
+                                                                                      use air temperature
+     The difference in speed of sound in different materials can be easily under-     to be approximately
+stood from the structure of molecules of a substance. The transmission of sound       20oC .
+in different substances depends on the structure of the particles in the substances.
+Since the particles in solids are close together, they easily pass the sound to the
+next particles by collision and the sound moves faster. The particles in liquids
+are close together but not bound. However, in gases, the particles are far apart
+and collision between them takes place rarely. This is why sound travels slower
+134                                          Unit 6 Mechanical Oscillation and Sound Wave
+
+           Key Concept:               Table 6.1 Speed of sound in various materials.
+
+              Sound travels slower    S. No       Material      Speed of sound in m/s
+              in liquid than in
+              solids and faster in      1         Air (0oC )                 331
+              liquids than in gases.    2         Air (0oC )                 343
+              Speed of sound in         3    Sea water (25oC )              1533
+              liquids and solids is     4      Water (25oC )                1493
+              not affected signifi-     5                                   5950
+              cantly by the change      6            Iron                   1960
+              in temperature, but       7            Lead                   1600
+              affected by their                    Rubber
+              body structure.
+                                      in liquid than in solids and faster in liquids than in gases. The speed of sound in
+           Exercise 6.4               different materials is given in Table 6.1.
+
+              Discuss with your       Reflection, Refraction, Diffraction and Interference of Sound
+              friends the following
+              questions. What         Echo is used in SONAR (Sound Navigation and Ranging) to find the depth of seas
+              do you hear if you      or distance of submarines. The principle used here is the fact that time taken for
+              shout in a big empty    the sound to reach the obstacle from the source is equal to the time taken for it to
+              hall or in a forest?    return.
+              Have you ever used
+              whip to scare birds     When you shout in an empty hall or in a forest, the sound will bounce back from
+              or animals? What is     the wall or forest and comes towards you. We call this the reflection of sound. The
+              the sound that you      reflection of sound from hard surfaces is called an "echo".
+              hear back?
+                                      Hard substances such as walls, rocks, hills, metals, wood, buildings, etc. are good
+                                      reflectors of sound since they are polished and hard. But when sound strikes soft
+                                      surfaces such as wool, cloth, etc. most of the sound energy is absorbed. When
+                                      you shout or whistle while you are at some distance away from a tall building or a
+                                      mountain, you may be able to hear the original sound and the reflected sound as
+                                      two separate sounds.
+
+                                          Key Concept:
+                                          The reflection of sound from hard surfaces is called an echo.
+6.4 Sound Waves                                                                    135
+
+                        Figure 6.10 Reflection of sound from an object.
+     Sound bends (changes its direction) when the parts of the wave fronts travel
+at different speed. This occurs, for example, in uneven winds or when sound is
+
+Figure 6.9 : Demonstration of reflection of sound (echo).
+136                        Unit 6 Mechanical Oscillation and Sound Wave
+
+     Exercise 6.5                              Figure 6.11 Reflection of sound during the day and night
+
+     When do we hear       travelling through an air of uneven temperature. Such bending or change in the
+     sounds clearly? Is    direction of sound wave due to change in its speed is called refraction. During a
+     it during the day or  day, the air near the ground is warmer than the rest of the air. This means that
+     at night? Discuss     the speed of sound near the ground increases making them bend away from the
+     this phenomena in     ground. However, during the night time, the air near the ground is colder than
+     groups.               the rest of the air and the speed of sound near the ground decreases. This makes
+                           sound waves bend towards the ground.
+
+                                Sound wave also changes its direction or spreads out. Such a change in the
+                           direction or spreading out of sound wave as it passes through an opening or
+                           around a barrier in its path is known as diffraction. Diffraction is a phenomenon
+                           that we experience in our day to day life. It is because of diffraction of sound wave
+                           that we can hear others who are speaking to us from adjacent rooms. Diffraction
+                           is more pronounced with waves of longer wavelength. It means that we will be
+                           able to hear low frequencies around obstacles better than frequencies which are
+                           higher. The long wavelength waves can bend around obstacles and reach our
+                           ears from sources situated at distant places. This principle is also used while
+                           soundproofing a room. A superior quality sound proofing means that there are
+                           no openings present, as even a small aperture can let the sound spread in the
+                           whole area and cause disturbance by the process of diffraction.
+6.5 Superposition of Waves                                                                                         137
+
+6.5 Superposition of Waves                                                                Key Concept:
+
+  At the end of this section, you should be able to:                                      Superposition oc-
+       · define superposition principle;                                                  curs when two or
+                                                                                          more waves pass
+       · explain how standing waves are formed;                                           through a single
+                                                                                          point at the same
+       · define interference of waves.                                                    time.
+
+     When two or more waves pass through a single point at the same time the re-
+sultant instantaneous displacement at that point is the sum of the displacements
+that would be created separately by each wave, taking signs in to account. This
+principle is said to be the superposition principle.
+
+     Superposition is also known as Interference. Interference can be either con-
+structive or destructive depending on the phase between the interfering waves.
+Two waves are said to be in phase when corresponding points of each wave reach
+maximum or minimum displacements at the same time. When two periodic
+waves with the same frequency and wavelength travel in the same direction in
+phase, their resultant wave is more amplified and we can say that the two waves
+interfere constructively.
+
+     If two periodic waves with the same frequency and wavelength travel in the
+same direction, but out of phase, the resulting wave is diminished (or may be
+zero) in amplitude. In such a case the two waves interfere destructively.
+
+Standing Waves
+
+The superposition of two identical waves travelling in opposite directions in the
+same medium gives standing (stationary) wave. If you have ever plucked a guitar
+string, or blown across the mouth of a pop bottle to create a tone, you have
+generated standing waves. In general, a standing wave is one that oscillates with
+time, but remains fixed in its location. It is in this sense that the wave is said to be
+"standing."
+
+     The positions in the medium at which maximum displacement occurs are
+called antinodes (A) and those positions with zero displacement are called nodes
+(N). Note that:
+
+·  The  distance  between   adjacent  antinodes  is  equal     to  
+                                                                   2
+
+·  The  distance  between   adjacent  nodes  is  equal  to     .
+                                                            2
+138                                                      Unit 6 Mechanical Oscillation and Sound Wave
+
+                              Figure 6.12 Superposition of two identical waves results in a standing wave.
+
+                           ·  The  distance  between  a  node  and  an  adjacent  antinode  is     .
+                                                                                                4
+
+     Key Concept:          6.6 Characteristics of Sound Waves
+
+     The superposition       At the end of this section, you should be able to:
+     of two identical             · define terms like loudness, pitch, and timbre (quality);
+     waves travelling in
+     opposite directions          · identify sound pollution issues in the surrounding and justify problems
+     in the same medium              identified in relation to sound standards.
+     gives standing (sta-
+     tionary) wave.             Sound cannot travel through a vacuum.The movement of molecules of a
+                           medium is essential for the propagation of sound waves. The characteristics of
+                           sound are:
+                           Pitch: The pitch of a sound depends on the frequency of the sound wave. The
+                           higher the frequency of the sound waves, the higher their pitch. In higher pitch
+                           sounds, the particles vibrate more often past their equilibrium position per sec-
+6.6 Characteristics of Sound Waves                                                                           139
+
+ond.                                                                                Exercise 6.6
+                                                                                    What is the dif-
+Loudness: The loudness of a sound depends on the amplitude of the sound wave.       ference between
+If the amplitude is greater, the sound is louder. In louder sounds, the particles   louder and quieter
+move further from their equilibrium position. The loudness of a sound is mea-       sounds, or higher
+sured in decibel (dB). Exposure to elevated sound that may lead to adverse effects  pitch and lower
+in humans or other living organisms is called sound pollution. Some of the ad-      pitch sounds? Why
+verse effects include hypertension, hearing loss, sleep disturbances, etc. A noise  does the same note
+becomes harmful when it exceeds 75 dB and painful above 120 dB.                     sound different
+                                                                                    from a violin to a
+Timbre (Quality): The same note played on different instruments sounds dis-         piano? Discuss in
+tinctly different. Timber or quality is the property of tone that distinguishes it  groups and with
+from another tone of the same pitch and intensity but produced by different         your teacher.
+sources. Quality does not mean good or bad, it just refers to the difference in
+sound.                                                                              Activity 6.7
+
+    Key Concept:                                                                    What do you think
+    Pitch refers to the highness or lowness of a sound. Loudness or intensity       are the causes of
+    describes your perception of the energy of the sound. The loudness of           sound pollution in
+    a sound is measured in decibel (dB). Timbre is a general term for the           your locality? Dis-
+    distinguishable characteristics of a tone.                                      cuss in groups and
+                                                                                    suggest possible
+Virtual Laboratory                                                                  solutions to avoid
+                                                                                    some of them.
+     Click on the following links to perform virtual laboratory on mechani-
+    cal oscillation and sound wave under the guidance of your teacher.
+
+        1. Pendulum Lab PhET Experiment
+
+        2. Masses and Springs PhET Experiment
+
+        3. Wave on a String PhET Experiment
+
+        4. Wave Interference PhET Experiment
+140  Unit 6 Mechanical Oscillation and Sound Wave
+
+     Unit Summary
+
+          · Oscillation, also known as periodic motion is a to and fro motion
+             about a fixed point called equilibrium position.
+
+          · Wave is a disturbance that propagates from source carrying energy.
+             Waves that require material medium for their propagation are called
+             mechanical waves; and those which do not require medium for their
+             propagation are known as electromagnetic waves.
+
+          · Transverse waves are waves in which their direction of propagation
+             is perpendicular to the direction of vibrations of the particles of the
+             medium. However, the direction of movement of some waves is
+             parallel to the direction of vibrations of particles of the medium.
+             Such waves are called longitudinal waves.
+
+          · Sound waves are the most common example of longitudinal waves.
+             They travel through any material medium with a speed that depends
+             on the properties (density) of the medium.
+
+          · When two or more waves pass through a single point at the same
+             time the resultant instantaneous displacement at that point is the
+             sum of the displacements that would be created separately by each
+             wave, taking signs in to account. This principle is said to be the
+             superposition principle. The superposition of two identical waves
+             travelling in opposite directions in the same medium gives standing
+             (stationary) wave.
+
+     End of Unit Questions and Problems
+     Part I: Conceptual questions and workout problems
+
+         1. Calculate the period of a simple pendulum of length 4m.
+
+         2. An object of mass 2kg is attached to one end of a spring of spring
+             constant 800N/m. If the object is undergoing periodic motion on a
+             smooth horizontal surface, what is the period of oscillation?
+
+         3. Explain the difference in the speed of sound:
+
+               (a) between solids, liquids and gases
+6.6 Characteristics of Sound Waves                                          141
+
+       (b) between warm air and cold air
+
+ 4. In which type of wave are the vibrations parallel to the direction of
+     wave propagation? Give at least two examples for such type of wave.
+
+ 5. An electromagnetic wave has a wavelength of 10 nm. Calculate its
+     frequency.
+
+ 6. Draw diagrams to illustrate the difference between constructive and
+     destructive interference.
+
+ 7. Two identical waves of amplitude 4cm meet. What will be the ampli-
+     tude of the combined wave at a point where:
+
+       (a) they interfere constructively?
+       (b) They interfere destructively?
+
+ 8. Imagine you are sitting in a room and someone is playing kirar
+     outside and next to your room. You may be able to hear the sound
+     of the kirar through the open doorway, though you cannot see the
+     kirarist. Explain why?
+
+ 9. Sound travels along a steel rod of length 4m in a time of 0.0008 s.
+     What is the speed of sound in the steel?
+
+10. Calculate the speed of sound in air at 30 degree celsius.
+
+11. Suppose a man stands at a distance from a cliff and claps his hands.
+     He receives an echo from the cliff after 2 seconds. Calculate the
+     distance between the man and the cliff. Take the speed of sound to
+     be 343 m/s.
+
+12. A ship is sailing in a part of the sea where seabed is 500m below the
+     ship. The ship uses sonar to detect the seabed. How long will it take
+     a pulse of sound to travel to the seabed and return to the ship. Use
+     speed of sound in sea water to be 1500m/s.
+
+     Part II: Multiple Choice Questions
+
+13. With reference to waves, a disturbance is:
+142  Unit 6 Mechanical Oscillation and Sound Wave
+
+            (a) an oscillation produced by some energy that creates a wave.
+            (b) the resistance produced by some particles of a material.
+            (c) the number of oscillations per unit time
+            (d) the constructive or destructive interference of waves.
+
+     14. What is the period of a wave with a frequency of 2 Hz?
+
+            (a) 1 s
+            (b) 4 s
+            (c) 0.5 s
+            (d) 2 s
+
+     15. What kind of interference occurs between two identical waves mov-
+          ing in opposite directions?
+
+            (a) Constructive interference
+            (b) Destructive interference
+            (c) Both constructive and destructive interference
+            (d) Neither constructive nor destructive interference
+
+     16. Diffraction is
+
+            (a) The constructive interference of two waves of the same fre-
+                 quency travelling in the same direction
+
+            (b) The change in direction of waves as they pass through an open-
+                 ing or around a barrier in their path
+
+            (c) The change in the direction of waves as they pass from one
+                 medium to another
+
+            (d) The a change in the direction of waves when they bounce off a
+                 barrier
+
+     17. A closed organ pipe has
+
+            (a) a node at the closed end and an antinode at the open end
+            (b) an antinode at the closed end and a node at the open end
+            (c) a node at each end
+6.6 Characteristics of Sound Waves                                 143
+
+       (d) an antinode at each end
+
+18. The loudness (or intensity) of a sound wave is related to its
+
+       (a) frequency
+       (b) wavelength
+       (c) amplitude
+       (d) period
+Unit 7                                                                                Brainstorming
+                                                                                      Questions
+Temperature and Thermometry
+                                                                                      What is tempera-
+Introduction                                                                          ture? How do you
