@@ -18,7 +18,7 @@ INSERT INTO concept_relationships
     (from_concept_id, to_concept_id, relationship_type, evidence_tier, notes)
 SELECT from_cc.id, to_cc.id, seed.rel, seed.tier, seed.text
 FROM (VALUES
-    ('Isaac Newton', 'Mechanics', 'prerequisite'::relationship_type,
+    ('Isaac Newton', 'Mechanics', 'continuation'::relationship_type,
      'SOURCE_EXPLICIT'::evidence_tier,
      'Textbook states Newton laid the foundations for classical physics/ classical mechanics.'),
     ('Michael Faraday', 'Electromagnetism', 'continuation'::relationship_type,
@@ -30,7 +30,7 @@ FROM (VALUES
     ('Marie Curie', 'Nuclear Physics', 'continuation'::relationship_type,
      'SOURCE_EXPLICIT'::evidence_tier,
      'Textbook states Curie conducted pioneering research in the field of nuclear physics.'),
-    ('Albert Einstein', 'Classical Physics vs Modern Physics', 'deepening'::relationship_type,
+    ('Albert Einstein', 'Classical Physics vs Modern Physics', 'continuation'::relationship_type,
      'SOURCE_EXPLICIT'::evidence_tier,
      'Textbook credits Einstein''s relativity theory with a profound impact on classical mechanics.')
 ) AS seed(from_name, to_name, rel, tier, text)
