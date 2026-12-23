@@ -42,6 +42,8 @@ CREATE INDEX idx_textbook_units_subject_grade
 
 -- ---------------------------------------------------------------
 -- Subsections: individual lesson articles under a unit, with read state
+-- NOTE: The live database constraint is UNIQUE (unit_id, title); this
+-- migration file is out of date where it still lists UNIQUE (unit_id, page_number).
 -- ---------------------------------------------------------------
 CREATE TABLE subsections (
     id           SERIAL PRIMARY KEY,
