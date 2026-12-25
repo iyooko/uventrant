@@ -1,12 +1,7 @@
 const express = require('express');
-const { Pool } = require('pg');
+const pool = require('../db/pool');
 
 const router = express.Router();
-
-const pool = new Pool({
-  connectionString: process.env.POSTGRES_URI,
-  ssl: { rejectUnauthorized: false }
-});
 
 // @route   GET /api/subjects/progress
 // @desc    For each subject, count canonical_concepts linked via

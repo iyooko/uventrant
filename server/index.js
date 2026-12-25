@@ -11,6 +11,7 @@ app.get('/api/health', (req, res) => {
 })
 app.use('/api/users', require('./routes/users'))
 app.use('/api/subjects', require('./routes/subjects'))
+app.use('/api/concepts', require('./routes/concepts'))
 mongoose.connect(process.env.MONGODB_URI)
   .then(() => console.log('MongoDB connected'))
   .catch((err) => console.error('MongoDB connection error:', err.message))
