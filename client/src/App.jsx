@@ -5,9 +5,13 @@ import SubjectsGrid from './components/dashboard/SubjectsGrid';
 import LearningPath from './components/dashboard/LearningPath';
 import QuickHelp from './components/dashboard/QuickHelp';
 import StudyTip from './components/dashboard/StudyTip';
+import ExploreSearchPage from './pages/ExploreSearchPage';
+import ConceptDetailPage from './pages/ConceptDetailPage';
+import { usePathname } from './lib/navigation';
 import { useState, useEffect } from 'react';
 
 function App() {
+  const pathname = usePathname();
   const [subjects, setSubjects] = useState([
     { name: 'Mathematics', icon: 'Calculator', percentage: 85, color: '#6366f1', focusTopic: 'Calculus', topicCount: 12 },
     { name: 'Physics', icon: 'Zap', percentage: 72, color: '#f59e0b', focusTopic: 'Thermodynamics', topicCount: 8 },
@@ -37,6 +41,25 @@ function App() {
       });
     return () => { cancelled = true; };
   }, []);
+
+  const exploreDetailMatch = pathname.match(/^\/explore\/([^/]+)\/?$/);
+  const isExploreSearch = pathname === '/explore' || pathname === '/explore/';
+
+  if (exploreDetailMatch) {
+    return (
+      <DashboardLayout>
+        <ConceptDetailPage conceptId={decodeURIComponent(exploreDetailMatch[1])} />
+      </DashboardLayout>
+    );
+  }
+
+  if (isExploreSearch) {
+    return (
+      <DashboardLayout>
+        <ExploreSearchPage />
+      </DashboardLayout>
+    );
+  }
 
   const user = {
     name: "Alex",

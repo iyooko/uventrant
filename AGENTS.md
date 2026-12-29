@@ -25,3 +25,14 @@ known issues get established.
   If a Postgres query fails with "(ENOTFOUND) tenant/user ... not
   found", check the Supabase dashboard for a "Project paused" banner
   and click Restore/Resume before assuming it's a credential problem.
+
+## Knowledge-graph seed rules (all subjects)
+- Dry-run only: never run seeds with --commit. Never edit an applied seed; fix mistakes in a new seed. No git commit or push by agents. Never print or edit secrets or .env.
+- Seed pattern: copy seeds 045 (first-of-grade), 053 (concepts), 055 (relationships), 066 (cross-grade). Temp links table plus a DO $$ count guard.
+- canonical_concepts.name is UNIQUE across ALL subjects. Query existing names first. Same idea: reuse the exact name. Different meaning: add a qualifier, e.g. "Energy (chemical)". Names are singular and capitalized.
+- No concepts for people, institutions or history. Never use a person as a prerequisite.
+- Prerequisite edge: FROM is the prerequisite of TO. Check direction on every edge. Prefer few solid edges. PEDAGOGICAL_INFERENCE only sparingly. No branch-of-science or example-only edges.
+- No duplicate edges (check the live DB first), no same-pair-different-type, no self-loops.
+- Textbook errors: never copy them into concepts. List them with page numbers in docs/review-<subject>-g<N>.md.
+- Chemistry seeds are numbered from 100 upward. Physics uses 067-099.
+- Keep docs/progress-<subject>-g<N>.md updated after every seed.
